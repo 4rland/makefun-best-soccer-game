@@ -2,6 +2,8 @@
 
 [![rank](https://make.fun/badge/best-soccer-game-20261207-1600/4rland/makefun-best-soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
 
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/4rland/makefun-best-soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
 A five-a-side football match that plays offline in a desktop browser from its own files. No network,
 no build step, no library: the turf, the stands, the kits and the ball are drawn by the game's own
 code with a seeded brush, and the match is simulated on a fixed 1/60 s step so the same seed always
